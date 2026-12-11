@@ -152,3 +152,4 @@ import "./task-151.js";
 import "./task-152.js";
 import "./task-153.js";
 import "./task-154.js";
+import "./task-155.js";
